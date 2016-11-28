@@ -1,1 +1,1 @@
-x
+* Ver [documentación original](https://doc.zeroc.com/display/Ice36/Hello+World+Application) de Zeroc Inc.
