@@ -2,4 +2,6 @@
 de la Universidad de La Frontera
 
 ***
-Este curso esta siendo desarrollado por integrantes de la agrupación ASTROUFRO.
+Este curso esta siendo desarrollado por integrantes de la agrupación ASTROUFRO, y será realizado en el laboratorio ASTROUFRO**LAB** que dispone de un ambiente de desarrollo para distintas arquitecturas de hardware, sistemas operativos y lenguajes de programación.
+
+ASTROUFRO
