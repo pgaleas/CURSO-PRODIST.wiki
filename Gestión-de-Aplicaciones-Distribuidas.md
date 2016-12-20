@@ -13,7 +13,7 @@ IceGrid Registry contiene información sobre:
  + las aplicaciones actualmente desplegadas 
  + los nodos de computo disponibles, etc.
 
-Además IceGrid incluye una interfaz de usuario que permite controlar todas sus características. Existe una aplicación de linea de comando llamada `icegridadmin` 
+Además IceGrid incluye herramientas de administración para el usuario que permite controlar todas sus características: una aplicación de linea de comando llamada `icegridadmin` y otra interfaz gráfica llamada `icegridgui` 
 
 
  
