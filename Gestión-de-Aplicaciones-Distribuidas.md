@@ -1,4 +1,4 @@
-Ice proporciona dos herramientas básicas para el manejos de aplicaciones distribuidas: **IceGrid** y **IcePatch2**. La combinación de estas aplicaciones permite hacer realidad el concepto de _transparencia de localización_, un fundamento esencial en cualquier sistema distribuido.
+Ice proporciona dos herramientas básicas para el manejos de aplicaciones distribuidas: **IceGrid** y **IcePatch2**. La combinación de estas aplicaciones permite hacer realidad el concepto de _transparencia de localización_, un elemento esencial en cualquier sistema distribuido.
 
 
 # IceGrid
