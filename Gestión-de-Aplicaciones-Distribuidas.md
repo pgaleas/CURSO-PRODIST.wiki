@@ -26,7 +26,7 @@ Algunos de los conceptos básicos que maneja IceGrid se describen a continuació
 - **Nodo** : Corresponde a una instancia de _IceGrid Node_, el cual identifica a un "nodo lógico" que no tiene por que ser un computador físico, pudiendo haber más de un un _IceGrid Node_ ejecutándose en un mismo computador, que a su vez podría estar vinculado a un mismo Registry o a distintos.
 - **Servidor** : Identifica, mediante un nombre único, a un programa que se ejecutará en un _Nodo_. Incluye los atributos y propiedades que puedan ser necesarios para su configuración. Nótese que el programa a ejecutar puede ser también un Cliente o incluso un programa que no tiene nada que ver con Ice.
 - **Adaptador de Objetos** : Incluye datos específicos de un adaptador de objetos utilizado en un servidor Ice, incluyendo endpoints, objetos bien conocidos, etc.
-- **Aplicación** : Se refiere al conjunto de servicios, objetos y su respectiva configuración que conforman la aplicación distribuida. LAs descripciones de aplicaciones se pueden almacenar en la base de datos de IceGrid y también se pueden exportar como archivos XML.
+- **Aplicación** : Se refiere al conjunto de servicios, objetos y su respectiva configuración que conforman la aplicación distribuida. Las descripciones de aplicaciones se pueden almacenar en la base de datos de IceGrid y también se pueden exportar como archivos XML.
  
 
 
