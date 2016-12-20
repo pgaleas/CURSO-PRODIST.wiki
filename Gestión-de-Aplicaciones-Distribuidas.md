@@ -6,7 +6,7 @@ Facilita la gestión, depuración y despliegue de aplicaciones distribuidas.
 
 ## Componentes de IceGrid
 + IceGrid _Registry_ : Es el que determina que objetos son parte de una aplicación. El _Registry_ es un componente clave en el sistema. Pueden existir varios _Registry_ en un Grid, pero sólo uno por cada aplicación distribuida.
-Por otro lado IceGrid requiere que cada nodo del sistema ejecute el servicio _IceGrid Node_. A través de esta aplicación, IceGrid determina que computadores están disponibles para la ejecución de componentes de la aplicación.
+Por otro lado, IceGrid requiere que cada nodo del sistema ejecute el servicio _IceGrid Node_. A través de esta aplicación, IceGrid determina que computadores están disponibles para la ejecución de componentes de la aplicación.
 
 Contiene información sobre 
  + los objetos remotos conocidos por el sistema distribuido, 
