@@ -2,6 +2,8 @@ Ice proporciona dos herramientas básicas para el manejos de aplicaciones distri
 
 
 # IceGrid
+![IceGrid](https://github.com/ASTROINGENIERIA/ASTROUFRO/blob/master/images/IceGrid-Scheme.png)
+
 Es un servicio que permite la localización y la activación de servidores. En otras palabras, facilita la gestión, depuración y despliegue de aplicaciones distribuidas.
 IceGrid permite a los clientes el usar _proxies indirectos_,  los cuales no contienen ni nombres de servidores, ni números IP, ni números de puertos. IceGrid puede activar servidores según la demanda, es decir, cuando un cliente los solicita por primera vez. 
 IceGrid también posee algunas funciones avanzadas para:
