@@ -40,7 +40,12 @@ Algunos de los conceptos básicos que maneja IceGrid se describen a continuació
 - **Adaptador de Objetos** : Incluye datos específicos de un adaptador de objetos utilizado en un servidor Ice, incluyendo endpoints, objetos bien conocidos, etc.
 - **Aplicación** : Se refiere al conjunto de servicios, objetos y su respectiva configuración que conforman la aplicación distribuida. Las descripciones de aplicaciones se pueden almacenar en la base de datos de IceGrid y también se pueden exportar como archivos XML.
  
+## Configuración de IceGrid
 
+## Ejecutando IceGrid         
+
+
+# Creando Una Aplicación Distribuida
 
 
 # IcePatch2
