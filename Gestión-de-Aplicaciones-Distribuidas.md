@@ -26,6 +26,9 @@ IceGrid Registry contiene información sobre:
 ### IceGrid Node
 Por otro lado, IceGrid requiere que cada nodo del sistema ejecute el servicio _IceGrid Node_. A través de esta aplicación, IceGrid determina que computadores están disponibles para la ejecución de componentes de la aplicación. _IceGrid Node_ es básicamente un proceso para poner en marcha y monitorear servidores. En cada máquina en la cual corren servidores asociados a IceGrid, debe correr un proceso de _IceGrid Node_. En donde cada _IceGrid Node_ se comunica con el _IceGrid Registry_ para mantener a este último sobre el status de los servidores.
 
+En el ejemplo de la figura, la máquina en donde se ejecuta el _Registry_ no ejecuta ni servidores ni el Node. Sin embargo es común que que lo haga. En el caso de que una máquina efectivamente ejecute el Registry y también el Node, se pueden colocar ambos en un mismo proceso, utilizando la siguiente configuración: `IceGrid.Node.CollocateRegistry=1`
+
+
 ### Herramientas de Administración
 Además IceGrid incluye herramientas de administración para el usuario que permite controlar todas sus características: una aplicación de linea de comando llamada `icegridadmin` y otra interfaz gráfica llamada `icegridgui`.
 
