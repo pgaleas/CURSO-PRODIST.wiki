@@ -17,13 +17,18 @@ IceGrid también posee algunas funciones avanzadas para:
 ## Componentes de IceGrid
 ### IceGrid Registry
 Es el que determina que objetos son parte de una aplicación. El _Registry_ es un componente clave en el sistema. Pueden existir varios _Registry_ en un Grid, pero sólo uno por cada aplicación distribuida.
-Por otro lado, IceGrid requiere que cada nodo del sistema ejecute el servicio _IceGrid Node_. A través de esta aplicación, IceGrid determina que computadores están disponibles para la ejecución de componentes de la aplicación.
 IceGrid Registry contiene información sobre:
  + los objetos remotos conocidos por el sistema distribuido, 
  + las aplicaciones actualmente desplegadas 
  + los nodos de computo disponibles, etc.
 
+### IceGrid Node
+Por otro lado, IceGrid requiere que cada nodo del sistema ejecute el servicio _IceGrid Node_. A través de esta aplicación, IceGrid determina que computadores están disponibles para la ejecución de componentes de la aplicación.
+
+### Herramientas de Administración
 Además IceGrid incluye herramientas de administración para el usuario que permite controlar todas sus características: una aplicación de linea de comando llamada `icegridadmin` y otra interfaz gráfica llamada `icegridgui`.
+
+### Conceptos Básicos
 Algunos de los conceptos básicos que maneja IceGrid se describen a continuación:
 - **Nodo** : Corresponde a una instancia de _IceGrid Node_, el cual identifica a un "nodo lógico" que no tiene por que ser un computador físico, pudiendo haber más de un un _IceGrid Node_ ejecutándose en un mismo computador, que a su vez podría estar vinculado a un mismo Registry o a distintos.
 - **Servidor** : Identifica, mediante un nombre único, a un programa que se ejecutará en un _Nodo_. Incluye los atributos y propiedades que puedan ser necesarios para su configuración. Nótese que el programa a ejecutar puede ser también un Cliente o incluso un programa que no tiene nada que ver con Ice.
